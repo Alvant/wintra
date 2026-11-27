@@ -1,0 +1,682 @@
+{
+  "datasets": {
+    "watan-2004": {
+      "eligible_labels": [
+        {
+          "label_id": "watan-2004.culture",
+          "name": "Культура",
+          "name_en": "Culture",
+          "name_ru": "Культура",
+          "definition_en": "Art, literature, cultural practices, shared cultural meanings and heritage are included. Social life belongs here when its cultural expression or meaning is the local subject, rather than merely because people participate in it.",
+          "explanation_ru": "Сюда относятся искусство, литература, культурные практики, общие культурные смыслы и наследие. Социальная жизнь относится сюда, когда локальный предмет высказывания — её культурное выражение или смысл, а не просто участие в ней людей.",
+          "include_examples": [
+            "A critic discusses how a novel uses alternating narrators to portray memory.",
+            "An account explains the symbolic patterns in a community’s traditional weaving.",
+            "A museum describes the artistic features and cultural significance of restored pottery."
+          ],
+          "exclude_examples": [
+            "A survey examines how household composition affects social support: the local subject is Society and education.",
+            "A discussion explains a prayer as an act of worship and an expression of faith: the local subject is Religion.",
+            "A visitor program offers a guided museum visit followed by an evening walking tour: the local subject is Travel and tourism.",
+            "A publisher describes printing costs, sales revenue and investment: these economic aspects belong to Economics."
+          ]
+        },
+        {
+          "label_id": "watan-2004.economy",
+          "name": "Экономика",
+          "name_en": "Economics",
+          "name_ru": "Экономика",
+          "definition_en": "Production, markets, enterprises, money and labor in its economic roles are included. The local subject may be an economic aspect of another activity, such as prices or employment, without making the activity’s other aspects economic.",
+          "explanation_ru": "Сюда относятся производство, рынки, предприятия, деньги и труд в его экономических ролях. Локальным предметом может быть экономическая сторона другой деятельности, например цены или занятость, но это не делает экономическими остальные стороны этой деятельности.",
+          "include_examples": [
+            "Factories reduce output as demand for their products declines.",
+            "A lender changes interest rates, altering the cost of borrowing for businesses.",
+            "An analysis relates hotel room prices and tourism employment to seasonal demand."
+          ],
+          "exclude_examples": [
+            "A visitor service arranges hotel check-in and a guided excursion: the local subject is Travel and tourism.",
+            "A discussion examines workers’ friendships and social support: the local subject is Society and education.",
+            "A court decides whether a dismissal violated employment law: the legal claim belongs to Politics, law and security.",
+            "A publisher discusses a novel’s narrative voice and imagery: the local subject is Culture."
+          ]
+        },
+        {
+          "label_id": "watan-2004.religion",
+          "name": "Религия",
+          "name_en": "Religion",
+          "name_ru": "Религия",
+          "definition_en": "Religious beliefs, practices, institutions and meanings are included, including doctrine, worship and religious interpretations of conduct. Legal, cultural or visitor aspects of a religious setting follow their own local subjects rather than becoming religious solely through that setting.",
+          "explanation_ru": "Сюда относятся религиозные верования, практики, институты и смыслы, включая вероучение, богослужение и религиозные толкования поведения. Правовые, культурные или связанные с посещением стороны религиозной среды определяются по собственному локальному предмету, а не становятся религиозными только из-за этой среды.",
+          "include_examples": [
+            "A teacher explains a doctrine concerning divine mercy and human responsibility.",
+            "Worshippers describe the spiritual meaning of fasting and communal prayer.",
+            "A religious institution discusses its role in teaching faith and conducting worship."
+          ],
+          "exclude_examples": [
+            "A court considers the legal right to practice a religion: the local subject is Politics, law and security.",
+            "An art historian explains the painted patterns and cultural heritage of a place of worship: the local subject is Culture.",
+            "A visitor program explains how to book a guided tour of a religious monument: the local subject is Travel and tourism.",
+            "A study examines social networks among members of a congregation: the social relationships belong to Society and education."
+          ]
+        },
+        {
+          "label_id": "watan-2004.sports",
+          "name": "Спорт",
+          "name_en": "Sport",
+          "name_ru": "Спорт",
+          "definition_en": "Sporting disciplines, competitions, participants in sporting roles and sporting activity are included. Medical care, commercial transactions or other aspects associated with sport follow their local subjects.",
+          "explanation_ru": "Сюда относятся спортивные дисциплины, соревнования, участники в спортивных ролях и спортивная деятельность. Медицинская помощь, коммерческие сделки и другие стороны, связанные со спортом, определяются по их локальному предмету.",
+          "include_examples": [
+            "A coach changes the defensive formation before a football match.",
+            "A runner improves her race time after practicing pacing and starting technique.",
+            "A referee applies the rules to decide whether a goal should count."
+          ],
+          "exclude_examples": [
+            "A clinician diagnoses a runner’s ligament injury and prescribes rehabilitation: the local subject is Medicine and health.",
+            "A club discusses sponsorship revenue and wage expenditure: the local subject is Economics.",
+            "A lesson examines how peer encouragement affects pupils’ motivation: the local subject is Society and education.",
+            "An engineer explains how a timing sensor detects a passing object: the device and its operation belong to Science and technology."
+          ]
+        },
+        {
+          "label_id": "watan-2004.politics_law_security",
+          "name": "Политика, право и безопасность",
+          "name_en": "Politics, law and security",
+          "name_ru": "Политика, право и безопасность",
+          "definition_en": "Government, law, diplomacy, conflict, public security and national security are included. A legal right, public decision or security action is considered in its own local meaning; a social, religious, economic or technical setting alone does not establish this subject.",
+          "explanation_ru": "Сюда относятся государственное управление, право, дипломатия, конфликты, общественная и национальная безопасность. Юридическое право, государственное решение или действие в сфере безопасности рассматриваются по собственному локальному смыслу; одна лишь социальная, религиозная, экономическая или техническая среда не устанавливает этот предмет.",
+          "include_examples": [
+            "A legislature debates a proposed law and the limits of executive authority.",
+            "Diplomats negotiate a ceasefire while border forces discuss security arrangements.",
+            "A court reviews whether a restriction infringes the legal right to religious worship."
+          ],
+          "exclude_examples": [
+            "A religious commentary explains worship as a duty grounded in doctrine: the local subject is Religion.",
+            "A study examines migrants’ family ties and social integration: the local subject is Society and education.",
+            "An analysis explains inflation and changes in purchasing power: the local subject is Economics.",
+            "An engineer compares the encryption mechanisms of two communication systems: the technical subject belongs to Science and technology."
+          ]
+        },
+        {
+          "label_id": "watan-2004.society_education",
+          "name": "Общество и образование",
+          "name_en": "Society and education",
+          "name_ru": "Общество и образование",
+          "definition_en": "Social relations, groups and behavior, demography, migration, psychological processes and education are included. Clinical care is distinct, and cultural expression, religious meaning, legal status or economic labor follows the subject expressed locally.",
+          "explanation_ru": "Сюда относятся социальные отношения, группы и поведение, демография, миграция, психологические процессы и образование. Клиническая помощь составляет отдельный предмет; культурное выражение, религиозный смысл, правовой статус или экономическая роль труда определяются по предмету, выраженному локально.",
+          "include_examples": [
+            "A survey examines how household composition and migration affect social support.",
+            "A teacher compares ways of teaching reading and assessing pupils’ understanding.",
+            "A study examines attention, memory and motivation during learning."
+          ],
+          "exclude_examples": [
+            "A clinician assesses a patient’s symptoms and selects treatment for an anxiety disorder: the local subject is Medicine and health.",
+            "A discussion explains the symbolic patterns and inherited meanings of traditional weaving: the local subject is Culture.",
+            "A court determines the legal conditions for residence permits: the local subject is Politics, law and security.",
+            "A report examines wages and demand for labor: the local subject is Economics.",
+            "A methods paper compares statistical estimators themselves, rather than the social relationships studied with them: the local subject is Science and technology."
+          ]
+        },
+        {
+          "label_id": "watan-2004.health",
+          "name": "Медицина и здоровье",
+          "name_en": "Medicine and health",
+          "name_ru": "Медицина и здоровье",
+          "definition_en": "Health, disease, prevention, treatment and care are included, including physical and mental health and clinical practice. Education about health and research involving medicine follow the local claim: teaching processes or scientific methods can be distinct from the health subject they address.",
+          "explanation_ru": "Сюда относятся здоровье, болезни, профилактика, лечение и уход, включая физическое и психическое здоровье и клиническую практику. Образование в области здоровья и исследования, связанные с медициной, определяются по локальному утверждению: процессы обучения или научные методы могут составлять отдельный предмет по отношению к вопросам здоровья, к которым они обращены.",
+          "include_examples": [
+            "A clinician assesses a patient’s symptoms and selects treatment for an anxiety disorder.",
+            "A public health program explains how vaccination reduces the risk of infection.",
+            "A medical team diagnoses a runner’s ligament injury and plans rehabilitation."
+          ],
+          "exclude_examples": [
+            "A teacher compares classroom exercises for helping students understand a health lesson: the teaching process belongs to Society and education.",
+            "A study examines attention and memory during ordinary learning: the local subject is Society and education.",
+            "A methods paper compares the accuracy of laboratory measuring instruments themselves: the local subject is Science and technology.",
+            "A coach discusses race pacing and starting technique: the sporting activity belongs to Sport.",
+            "An ecological account examines how contamination disrupts food webs: the local subject is Ecology and conservation."
+          ]
+        },
+        {
+          "label_id": "watan-2004.science_technology",
+          "name": "Наука и технологии",
+          "name_en": "Science and technology",
+          "name_ru": "Наука и технологии",
+          "definition_en": "Scientific phenomena and methods, computing and engineering are included. When these intersect with another eligible subject, follow the local claim about the phenomenon, method, device or application; using a scientific method does not transfer its subject to the object studied.",
+          "explanation_ru": "Сюда относятся научные явления и методы, вычислительная техника и инженерное дело. При пересечении с другим допустимым предметом следует учитывать локальное утверждение о явлении, методе, устройстве или применении; использование научного метода не переносит его предмет на изучаемый объект.",
+          "include_examples": [
+            "An experiment explains how pressure changes the boiling temperature of a liquid.",
+            "An engineer describes how a timing sensor detects a passing object.",
+            "A methods paper compares statistical estimators for bias and explains an algorithm’s computational cost."
+          ],
+          "exclude_examples": [
+            "A clinical team uses a measuring instrument to guide a patient’s treatment: the treatment claim belongs to Medicine and health.",
+            "A teacher examines how pupils learn to read: the learning process belongs to Society and education.",
+            "An ecological study examines how species interactions sustain a wetland food web: the local subject is Ecology and conservation.",
+            "A lender uses a forecasting algorithm to estimate loan defaults: the lending subject belongs to Economics.",
+            "An account explains the artistic imagery of a digital illustration: the artistic subject belongs to Culture."
+          ]
+        },
+        {
+          "label_id": "watan-2004.environment",
+          "name": "Экология и охрана природы",
+          "name_en": "Ecology and conservation",
+          "name_ru": "Экология и охрана природы",
+          "definition_en": "Ecosystems, environmental impacts and environmental protection are included. A landscape or destination fits when the local subject concerns ecological relationships, environmental effects or conservation, rather than its scenery or visitor appeal alone.",
+          "explanation_ru": "Сюда относятся экосистемы, воздействие на окружающую среду и её охрана. Ландшафт или место назначения относятся сюда, когда локальный предмет касается экологических связей, воздействия на среду или охраны природы, а не только пейзажа или привлекательности для посетителей.",
+          "include_examples": [
+            "An ecological study explains how species interactions sustain a wetland food web.",
+            "A conservation plan restores nesting habitat and reduces disturbance to wildlife.",
+            "An assessment examines how visitor traffic damages fragile vegetation and proposes protective measures."
+          ],
+          "exclude_examples": [
+            "A travel guide offers a scenic wetland walk and explains where visitors can join a guided tour: the local subject is Travel and tourism.",
+            "A technical account explains how an optical sensor measures light: the device and measurement mechanism belong to Science and technology.",
+            "A clinician explains how exposure to a pollutant affects a patient’s lungs and treatment: the local subject is Medicine and health.",
+            "An account discusses the cultural symbolism of a landscape painting: the local subject is Culture.",
+            "A mountain name used only to locate a meeting is background; its location alone does not express an ecological subject."
+          ]
+        },
+        {
+          "label_id": "watan-2004.travel_tourism",
+          "name": "Путешествия и туризм",
+          "name_en": "Travel and tourism",
+          "name_ru": "Путешествия и туризм",
+          "definition_en": "Trips, tourist destinations and routes, visitor experience and visitor programs or services are included, rather than geography as a whole. Economic, scientific, ecological and cultural aspects follow their local subjects, and a bare place reference may be background.",
+          "explanation_ru": "Сюда относятся поездки, туристические направления и маршруты, опыт посетителей, программы и услуги для них, а не география в целом. Экономические, научные, экологические и культурные стороны определяются по их локальному предмету, а простое упоминание места может быть фоновым.",
+          "include_examples": [
+            "A visitor program combines a guided museum visit with an evening walking tour.",
+            "A travel guide offers a scenic wetland walk and explains where visitors can join a guided tour.",
+            "A visitor service explains how to reserve a room, arrange check-in and follow a three-day sightseeing route."
+          ],
+          "exclude_examples": [
+            "An analysis relates hotel room prices and tourism employment to seasonal demand: these economic aspects belong to Economics.",
+            "An assessment examines how visitor traffic damages fragile vegetation: the environmental impact belongs to Ecology and conservation.",
+            "A museum account explains the artistic features and cultural significance of pottery: the local subject is Culture.",
+            "A scientific explanation describes how tectonic forces formed a mountain range: the local subject is Science and technology.",
+            "A city name used only to locate a meeting is background; a location alone does not express travel or a visitor experience."
+          ]
+        }
+      ]
+    },
+    "ruwiki-good-thematized-2026": {
+      "eligible_labels": [
+        {
+          "label_id": "ruwiki-good-thematized-2026.mathematics",
+          "name": "Математика и статистика",
+          "name_en": "Mathematics and statistics",
+          "name_ru": "Математика и статистика",
+          "definition_en": "Numbers, mathematical structures, proofs and statistical methods as subjects in their own right; computing devices and computational technology belong to Technology and industry.",
+          "explanation_ru": "Числа, математические структуры, доказательства и статистические методы как самостоятельные предметы обсуждения; вычислительные устройства и вычислительные технологии относятся к теме «Техника и промышленность».",
+          "include_examples": [
+            "The proof establishes that every structure satisfying these axioms has a unique identity element.",
+            "The comparison examines the bias of two statistical estimators."
+          ],
+          "exclude_examples": [
+            "The program stores records in a compressed file: the software design concerns Technology and industry.",
+            "The estimated decline in household borrowing concerns Economics and business, even when obtained with regression."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.physics",
+          "name": "Физика",
+          "name_en": "Physics",
+          "name_ru": "Физика",
+          "definition_en": "Physical laws, mechanisms and mechanics, including research methods and researchers in their physical-science roles; electronics discussed as engineered devices belongs to Technology and industry.",
+          "explanation_ru": "Физические законы, механизмы и механика, включая исследовательские методы и деятельность исследователей в области физики; электроника, рассматриваемая как инженерные устройства, относится к теме «Техника и промышленность».",
+          "include_examples": [
+            "The oscillation frequency changes as the restoring force increases.",
+            "The experiment tests how an electric field deflects a charged particle."
+          ],
+          "exclude_examples": [
+            "The circuit board connects the memory chips: the engineered device concerns Technology and industry.",
+            "The telescope survey describes the orbits of distant moons: the celestial objects concern Astronomy and space."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.chemistry",
+          "name": "Химия",
+          "name_en": "Chemistry",
+          "name_ru": "Химия",
+          "definition_en": "Substances, their composition and properties, chemical reactions and biochemical transformations; organisms and cellular organization concern Biology, while treatment and pharmacological use concern Medicine and health.",
+          "explanation_ru": "Вещества, их состав и свойства, химические реакции и биохимические превращения; организмы и клеточная организация относятся к биологии, а лечение и фармакологическое применение — к медицине и здоровью.",
+          "include_examples": [
+            "The catalyst lowers the barrier for the reaction between the dissolved compounds.",
+            "The enzyme converts the substrate into a product through hydrolysis."
+          ],
+          "exclude_examples": [
+            "The cell divides after copying its chromosomes: the cellular process concerns Biology.",
+            "The clinician adjusts the drug dose to reduce adverse effects: the therapeutic use concerns Medicine and health."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.astronomy-space",
+          "name": "Астрономия и космос",
+          "name_en": "Astronomy and space",
+          "name_ru": "Астрономия и космос",
+          "definition_en": "Celestial objects and their properties, space technology, spaceflight and the exploration of space; terrestrial aviation concerns Transport, and a physical law discussed without a celestial or spaceflight subject concerns Physics.",
+          "explanation_ru": "Небесные объекты и их свойства, космическая техника, космические полёты и освоение космоса; земная авиация относится к транспорту, а физический закон, обсуждаемый без предмета небесных объектов или космических полётов, — к физике.",
+          "include_examples": [
+            "The moon follows an eccentric orbit around the planet.",
+            "The spacecraft uses a guidance system to enter its transfer orbit."
+          ],
+          "exclude_examples": [
+            "The airliner carries passengers between inland airports: the aviation service concerns Transport.",
+            "The laboratory demonstration measures the force between two charged spheres: the physical mechanism concerns Physics."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.earth-science",
+          "name": "Науки о Земле",
+          "name_en": "Earth science",
+          "name_ru": "Науки о Земле",
+          "definition_en": "Geology, climate, hydrological processes and caves as Earth-science subjects; description of an individual water body as a place concerns Geography and places, while ecological relationships, conservation and farming concern Environment and agriculture.",
+          "explanation_ru": "Геология, климат, гидрологические процессы и пещеры как предметы наук о Земле; описание отдельного водного объекта как места относится к географии и местам, а экологические связи, охрана природы и земледелие — к экологии и сельскому хозяйству.",
+          "include_examples": [
+            "Groundwater dissolves limestone and enlarges the cave passages.",
+            "The analysis explains how seasonal rainfall changes runoff and long-term river discharge."
+          ],
+          "exclude_examples": [
+            "The lake lies north of the town and has several named bays: the description of a water body concerns Geography and places.",
+            "Restoring the wetland protects nesting habitat: the conservation subject concerns Environment and agriculture."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.geography",
+          "name": "География и места",
+          "name_en": "Geography and places",
+          "name_ru": "География и места",
+          "definition_en": "Territories, settlements, natural features and water bodies as places, travel and toponymy, including the history and etymology of geographical names; individual buildings concern Architecture and structures, and geological, climatic and hydrological processes concern Earth science.",
+          "explanation_ru": "Территории, поселения, природные объекты и водоёмы как места, путешествия и топонимика, включая историю и этимологию географических названий; отдельные здания относятся к архитектуре и сооружениям, а геологические, климатические и гидрологические процессы — к наукам о Земле.",
+          "include_examples": [
+            "The travel account describes a chain of villages along the eastern shore of a lake.",
+            "The account traces how the river acquired its name from an older expression for a winding channel."
+          ],
+          "exclude_examples": [
+            "Groundwater dissolves limestone to form underground passages: the process concerns Earth science.",
+            "The analysis compares case endings across several dialects: the linguistic system concerns Language and linguistics.",
+            "The hall has a vaulted roof supported by stone piers: the building design concerns Architecture and structures."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.biology",
+          "name": "Биология",
+          "name_en": "Biology",
+          "name_ru": "Биология",
+          "definition_en": "Organisms, cells, general physiology, evolution and paleontology; chemical and biochemical transformations as reactions concern Chemistry, treatment concerns Medicine and health, and applied farming concerns Environment and agriculture.",
+          "explanation_ru": "Организмы, клетки, общая физиология, эволюция и палеонтология; химические и биохимические превращения как реакции относятся к химии, лечение — к медицине и здоровью, а прикладное земледелие — к экологии и сельскому хозяйству.",
+          "include_examples": [
+            "The fossil limb reveals an evolutionary change in locomotion.",
+            "The cell divides after copying its chromosomes.",
+            "The animal maintains body temperature by changing blood flow near the skin."
+          ],
+          "exclude_examples": [
+            "The enzyme catalyzes hydrolysis of the substrate: the biochemical reaction concerns Chemistry.",
+            "A veterinarian treats the infection with a carefully adjusted dose: the clinical treatment concerns Medicine and health.",
+            "The grower changes sowing depth to improve the harvest: the farming practice concerns Environment and agriculture."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.health",
+          "name": "Медицина и здоровье",
+          "name_en": "Medicine and health",
+          "name_ru": "Медицина и здоровье",
+          "definition_en": "Treatment, pharmacology, veterinary medicine and medical professions in their health-care roles; general physiology concerns Biology, and the composition or reaction of a substance without a therapeutic subject concerns Chemistry.",
+          "explanation_ru": "Лечение, фармакология, ветеринария и медицинские профессии в их роли в оказании медицинской помощи; общая физиология относится к биологии, а состав или реакция вещества без терапевтического предмета — к химии.",
+          "include_examples": [
+            "The veterinarian selects a treatment for the animal’s infected wound.",
+            "The pharmacist checks the dose and possible interactions before dispensing the medicine."
+          ],
+          "exclude_examples": [
+            "The animal regulates body temperature through changes in blood flow: the general physiological function concerns Biology.",
+            "The dissolved compound reacts with an acid to release gas: the chemical reaction concerns Chemistry."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.environment-agriculture",
+          "name": "Экология и сельское хозяйство",
+          "name_en": "Environment and agriculture",
+          "name_ru": "Экология и сельское хозяйство",
+          "definition_en": "Ecological relationships, environmental protection and agricultural activities; organism taxonomy concerns Biology, Earth-system mechanisms concern Earth science, and preparation or consumption of food concerns Food and gastronomy.",
+          "explanation_ru": "Экологические связи, охрана природы и сельскохозяйственные занятия; систематика организмов относится к биологии, механизмы систем Земли — к наукам о Земле, а приготовление или употребление пищи — к еде и гастрономии.",
+          "include_examples": [
+            "Restoring the wetland creates feeding habitat and reduces pressure on nesting birds.",
+            "The farmer rotates crops and adjusts irrigation to maintain productive soil."
+          ],
+          "exclude_examples": [
+            "The species is assigned to a genus by its skeletal traits: the taxonomy concerns Biology.",
+            "The model explains how rainfall generates runoff: the hydrological process concerns Earth science.",
+            "The cook simmers the harvested beans with herbs: the preparation concerns Food and gastronomy."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.history-archaeology",
+          "name": "История и археология",
+          "name_en": "History and archaeology",
+          "name_ru": "История и археология",
+          "definition_en": "Past societies and their historical development, archaeology, dynasties and historical collections, including coin collecting; military affairs and contemporary politics are separate subjects, and a date alone does not express history.",
+          "explanation_ru": "Прошлые общества и их историческое развитие, археология, династии и исторические коллекции, включая коллекционирование монет; военное дело и современная политика являются отдельными предметами, а дата сама по себе не выражает историческую тему.",
+          "include_examples": [
+            "The excavated pottery reveals how the settlement’s trading practices changed across successive periods.",
+            "The collection groups old coins by dynasty and archaeological origin."
+          ],
+          "exclude_examples": [
+            "The battalion reorganized its defensive positions: the military operation concerns Military affairs and security.",
+            "The legislature defines the powers of the cabinet: the political institution concerns Politics and law.",
+            "The note gives only a meeting date, which is background rather than a historical subject."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.military-security",
+          "name": "Военное дело и безопасность",
+          "name_en": "Military affairs and security",
+          "name_ru": "Военное дело и безопасность",
+          "definition_en": "Wars, weapons, armed forces and military service, including people in their specifically military roles; civilian transport concerns Transport, and general government or legal activity concerns Politics and law.",
+          "explanation_ru": "Войны, вооружения, вооружённые силы и военная служба, включая деятельность людей в специально военных ролях; гражданский транспорт относится к транспорту, а общая государственная или правовая деятельность — к политике и праву.",
+          "include_examples": [
+            "The commander deployed the battalion to defend the supply route.",
+            "The warship’s armament was redesigned for naval combat."
+          ],
+          "exclude_examples": [
+            "The passenger ferry connects two coastal towns: the civilian service concerns Transport.",
+            "The constitutional court reviews a statute: the legal institution concerns Politics and law.",
+            "The excavated settlement shows changing household customs: the past society concerns History and archaeology."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.politics-law",
+          "name": "Политика и право",
+          "name_en": "Politics and law",
+          "name_ru": "Политика и право",
+          "definition_en": "Government, law and political activity, including people acting in political or legal roles; a general biography or an unspecified association with crime does not by itself establish this subject.",
+          "explanation_ru": "Государственное управление, право и политическая деятельность, включая деятельность людей в политических или правовых ролях; общая биография или неопределённая связь с преступностью сами по себе не устанавливают эту тему.",
+          "include_examples": [
+            "The legislature defines the powers of the cabinet.",
+            "The court interprets the statute governing appeals."
+          ],
+          "exclude_examples": [
+            "The commander orders the battalion to withdraw: the military action concerns Military affairs and security.",
+            "The excavation traces the growth of a dynastic settlement: the historical development concerns History and archaeology.",
+            "The sentence merely says that a person was born nearby, without political or legal content; the reference is background."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.economy-business",
+          "name": "Экономика и бизнес",
+          "name_en": "Economics and business",
+          "name_ru": "Экономика и бизнес",
+          "definition_en": "Economic processes, enterprises, entrepreneurship and money as economic or business subjects; collecting coins as historical objects concerns History and archaeology.",
+          "explanation_ru": "Экономические процессы, предприятия, предпринимательство и деньги как экономические или деловые предметы; коллекционирование монет как исторических объектов относится к истории и археологии.",
+          "include_examples": [
+            "The enterprise raises its selling price after production costs increase.",
+            "The lender changes interest rates on business loans."
+          ],
+          "exclude_examples": [
+            "The collector arranges ancient coins by dynasty: the historical collection concerns History and archaeology.",
+            "The comparison studies the bias of an estimator: the statistical method concerns Mathematics and statistics, even if loan data supplied the measurements."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.philosophy",
+          "name": "Философия",
+          "name_en": "Philosophy",
+          "name_ru": "Философия",
+          "definition_en": "Philosophical ideas, arguments and the intellectual work of philosophers; religious beliefs, worship and institutions concern Religion and mythology when those, rather than philosophical reasoning, are the local subject.",
+          "explanation_ru": "Философские идеи, аргументы и интеллектуальная деятельность философов; религиозные верования, богослужение и институты относятся к религии и мифологии, когда локальным предметом являются они, а не философское рассуждение.",
+          "include_examples": [
+            "The argument asks whether moral obligations can be justified independently of personal desires.",
+            "The philosopher distinguishes knowledge from a belief that happens to be true."
+          ],
+          "exclude_examples": [
+            "The congregation performs a ritual invoking a deity: the worship concerns Religion and mythology.",
+            "The account explains a shrine’s role in a sacred myth: the religious meaning concerns Religion and mythology."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.religion-mythology",
+          "name": "Религия и мифология",
+          "name_en": "Religion and mythology",
+          "name_ru": "Религия и мифология",
+          "definition_en": "Beliefs, religious institutions, myths, worship buildings in their religious significance and religious figures in their religious roles; philosophical arguments concern Philosophy and the design or construction of worship buildings concerns Architecture and structures.",
+          "explanation_ru": "Верования, религиозные институты, мифы, культовые здания в их религиозном значении и религиозные деятели в их религиозных ролях; философские аргументы относятся к философии, а проектирование или строительство культовых зданий — к архитектуре и сооружениям.",
+          "include_examples": [
+            "The congregation performs a ritual invoking a deity.",
+            "The shrine houses an object revered in the community’s creation myth."
+          ],
+          "exclude_examples": [
+            "The argument asks whether moral duties follow from reason: the philosophical reasoning concerns Philosophy.",
+            "The shrine’s roof rests on intersecting stone vaults: the structural design concerns Architecture and structures."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.language",
+          "name": "Язык и лингвистика",
+          "name_en": "Language and linguistics",
+          "name_ru": "Язык и лингвистика",
+          "definition_en": "Languages, writing systems, linguistic expressions and language researchers in their linguistic work; literary works concern Literature, while the history and etymology of geographical names concern Geography and places.",
+          "explanation_ru": "Языки, системы письма, языковые выражения и деятельность исследователей языка в области лингвистики; литературные произведения относятся к литературе, а история и этимология географических названий — к географии и местам.",
+          "include_examples": [
+            "The dialect marks plural nouns with a suffix absent from the neighboring variety.",
+            "The writing system represents consonants with separate signs."
+          ],
+          "exclude_examples": [
+            "The critic analyzes the narrator’s role in a novel: the work concerns Literature.",
+            "The account traces the origin of the river’s name in an older expression: the toponymy concerns Geography and places."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.literature",
+          "name": "Литература",
+          "name_en": "Literature",
+          "name_ru": "Литература",
+          "definition_en": "Literary and documentary texts, comics and writers in their work with texts; screen adaptations concern Film, television and animation, and linguistic systems concern Language and linguistics.",
+          "explanation_ru": "Литературные и документальные тексты, комиксы и деятельность писателей в работе с текстами; экранизации относятся к кино, телевидению и анимации, а языковые системы — к языку и лингвистике.",
+          "include_examples": [
+            "The novel alternates between two narrators with conflicting accounts.",
+            "The comic develops its story through the arrangement of panels and dialogue.",
+            "The documentary essay combines personal testimony with an account of village life."
+          ],
+          "exclude_examples": [
+            "The director adapts the novel through camera movement and editing: the screen work concerns Film, television and animation.",
+            "The analysis explains how a suffix marks plural nouns: the language system concerns Language and linguistics.",
+            "The newsroom verifies a source before publication: the journalistic practice concerns Media and communication."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.visual-performing-arts",
+          "name": "Изобразительное и сценическое искусство",
+          "name_en": "Visual and performing arts",
+          "name_ru": "Изобразительное и сценическое искусство",
+          "definition_en": "Painting, graphic art, sculpture, photography, theatre and dance as artistic practices and works; film, music and architecture are separate subjects.",
+          "explanation_ru": "Живопись, графика, скульптура, фотография, театр и танец как художественные практики и произведения; кино, музыка и архитектура являются отдельными предметами.",
+          "include_examples": [
+            "The sculptor shapes the figure to emphasize the tension of its pose.",
+            "The stage production uses gesture and choreography to develop the conflict.",
+            "The photograph frames a solitary figure against a sharply lit wall."
+          ],
+          "exclude_examples": [
+            "The director cuts between close-ups in a screen adaptation: the screen technique concerns Film, television and animation.",
+            "The composer develops the melody through harmonic variation: the composition concerns Music.",
+            "The hall’s columns support a vaulted roof: the structural design concerns Architecture and structures."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.architecture",
+          "name": "Архитектура и сооружения",
+          "name_en": "Architecture and structures",
+          "name_ru": "Архитектура и сооружения",
+          "definition_en": "Architecture and the design, construction and structural features of buildings, public structures and engineering structures; worship buildings in their religious significance concern Religion and mythology, and sporting activity concerns Sport.",
+          "explanation_ru": "Архитектура, проектирование, строительство и конструктивные особенности зданий, общественных и инженерных сооружений; культовые здания в их религиозном значении относятся к религии и мифологии, а спортивная деятельность — к спорту.",
+          "include_examples": [
+            "The shrine’s roof rests on intersecting stone vaults.",
+            "The stadium’s cantilevered roof shelters the stands without blocking sightlines.",
+            "The bridge transfers its load through an arch to the foundations."
+          ],
+          "exclude_examples": [
+            "The shrine houses an object revered in a creation myth: the sacred significance concerns Religion and mythology.",
+            "The team wins the final after scoring in extra time: the competition concerns Sport.",
+            "The town lies beside a wide river: the place description concerns Geography and places."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.film-television-animation",
+          "name": "Кино, телевидение и анимация",
+          "name_en": "Film, television and animation",
+          "name_ru": "Кино, телевидение и анимация",
+          "definition_en": "Screen works, their creation and professionals in screen production, including film, television and animation; comics as texts concern Literature, and journalism or media dissemination concerns Media and communication.",
+          "explanation_ru": "Экранные произведения, их создание и деятельность профессионалов экранного производства, включая кино, телевидение и анимацию; комиксы как тексты относятся к литературе, а журналистика или распространение информации через СМИ — к медиа и коммуникации.",
+          "include_examples": [
+            "The director cuts between close-ups to adapt the novel’s confrontation for the screen.",
+            "The animator changes the spacing of drawings to make the movement seem heavier."
+          ],
+          "exclude_examples": [
+            "The comic develops its story through panels and dialogue: the text concerns Literature.",
+            "The newsroom checks a witness’s account before broadcasting it: the journalism concerns Media and communication.",
+            "The stage actors use gestures before a live audience: the theatrical performance concerns Visual and performing arts."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.music",
+          "name": "Музыка",
+          "name_en": "Music",
+          "name_ru": "Музыка",
+          "definition_en": "Musical works, their performance, musical performers and ensembles in their musical activity; theatre considered through acting or staging rather than music concerns Visual and performing arts.",
+          "explanation_ru": "Музыкальные произведения, их исполнение, деятельность музыкальных исполнителей и коллективов в области музыки; театр, рассматриваемый через актёрскую игру или постановку, а не музыку, относится к изобразительному и сценическому искусству.",
+          "include_examples": [
+            "The composer develops the melody through harmonic variation.",
+            "The ensemble adjusts its phrasing to coordinate the final cadence."
+          ],
+          "exclude_examples": [
+            "The stage actors use posture and gesture to reveal the conflict: the theatrical performance concerns Visual and performing arts.",
+            "The editor cuts the film between two viewpoints: the screen construction concerns Film, television and animation."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.games",
+          "name": "Игры",
+          "name_en": "Games",
+          "name_ru": "Игры",
+          "definition_en": "Computer and tabletop games, their genres and their industry; sporting competitions concern Sport, while computing mechanisms discussed independently of game design or play concern Technology and industry.",
+          "explanation_ru": "Компьютерные и настольные игры, их жанры и индустрия; спортивные соревнования относятся к спорту, а вычислительные механизмы, обсуждаемые независимо от игрового проектирования или игры, — к технике и промышленности.",
+          "include_examples": [
+            "The tabletop game lets each player trade resources before moving a piece.",
+            "The studio changes the computer game’s progression system to reward exploration."
+          ],
+          "exclude_examples": [
+            "The sprinter wins the race with a faster final acceleration: the competition concerns Sport.",
+            "The analysis proves a bound on an encryption algorithm: the computational method concerns Technology and industry.",
+            "The animated film uses drawn frames to create movement: the screen work concerns Film, television and animation."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.sport",
+          "name": "Спорт",
+          "name_en": "Sport",
+          "name_ru": "Спорт",
+          "definition_en": "Sporting competitions, disciplines, athletes and sporting roles; the design and construction of sporting buildings concern Architecture and structures, while computer and tabletop games as games concern Games.",
+          "explanation_ru": "Спортивные соревнования, дисциплины, спортсмены и спортивные роли; проектирование и строительство спортивных зданий относятся к архитектуре и сооружениям, а компьютерные и настольные игры как игры — к играм.",
+          "include_examples": [
+            "The sprinter wins the race with a faster final acceleration.",
+            "The coach changes the team’s defensive formation before the final."
+          ],
+          "exclude_examples": [
+            "The stadium’s cantilevered roof shelters the stands: the structural design concerns Architecture and structures.",
+            "The tabletop game lets players exchange resources before moving pieces: the game rules concern Games."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.media-communication",
+          "name": "Медиа и коммуникация",
+          "name_en": "Media and communication",
+          "name_ru": "Медиа и коммуникация",
+          "definition_en": "Mass media, journalism and internet memes as forms and practices of public communication; television discussed as screen art concerns Film, television and animation, and communication hardware or protocols concern Technology and industry.",
+          "explanation_ru": "СМИ, журналистика и интернет-мемы как формы и практики публичной коммуникации; телевидение, рассматриваемое как экранное искусство, относится к кино, телевидению и анимации, а аппаратура или протоколы связи — к технике и промышленности.",
+          "include_examples": [
+            "The newsroom verifies a witness’s account before broadcasting the report.",
+            "Users circulate altered versions of a humorous image until it becomes an internet meme."
+          ],
+          "exclude_examples": [
+            "The director uses camera movement to develop a television drama’s conflict: the screen art concerns Film, television and animation.",
+            "The network protocol divides data into packets: the communication technology concerns Technology and industry.",
+            "The essay develops a narrator through a sequence of memories: the text concerns Literature."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.food",
+          "name": "Еда и гастрономия",
+          "name_en": "Food and gastronomy",
+          "name_ru": "Еда и гастрономия",
+          "definition_en": "Dishes, drinks, culinary ingredients and gastronomic practices; agricultural production concerns Environment and agriculture, while a substance’s reaction discussed chemically concerns Chemistry.",
+          "explanation_ru": "Блюда, напитки, кулинарные ингредиенты и гастрономические практики; сельскохозяйственное производство относится к экологии и сельскому хозяйству, а реакция вещества, рассматриваемая химически, — к химии.",
+          "include_examples": [
+            "The cook simmers the beans with herbs before serving the stew.",
+            "The tasting compares how roasting changes the flavor of the drink."
+          ],
+          "exclude_examples": [
+            "The farmer adjusts irrigation to improve the bean harvest: the cultivation concerns Environment and agriculture.",
+            "The analysis explains oxidation as electron transfer between reactants: the reaction concerns Chemistry."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.technology",
+          "name": "Техника и промышленность",
+          "name_en": "Technology and industry",
+          "name_ru": "Техника и промышленность",
+          "definition_en": "Engineering, computing equipment, programming, theoretical computational, information-theoretic and cryptographic methods, telecommunications, energy technology and industry; weapons, transport and space technology concern their respective subjects rather than general engineering.",
+          "explanation_ru": "Инженерия, вычислительная техника, программирование, теоретические вычислительные, информационные и криптографические методы, связь, энергетика и промышленность; вооружения, транспорт и космическая техника относятся к соответствующим предметным областям, а не к общей инженерии.",
+          "include_examples": [
+            "The program compresses records before storing them in a file.",
+            "The analysis compares the complexity and security of two encryption algorithms.",
+            "The circuit board connects the memory chips to the processor.",
+            "The network protocol divides data into packets for transmission."
+          ],
+          "exclude_examples": [
+            "The experiment measures the force between charged spheres: the physical law concerns Physics.",
+            "The spacecraft adjusts its trajectory for orbital insertion: the space technology concerns Astronomy and space.",
+            "The warship’s armament is redesigned for naval combat: the weaponry concerns Military affairs and security.",
+            "The passenger ferry connects coastal towns: the transport service concerns Transport.",
+            "The study compares the bias of statistical estimators: the statistical method concerns Mathematics and statistics."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.transport",
+          "name": "Транспорт",
+          "name_en": "Transport",
+          "name_ru": "Транспорт",
+          "definition_en": "Civilian aviation, vessels, roads and transport services; vessels discussed in a military role concern Military affairs and security, and spaceflight concerns Astronomy and space.",
+          "explanation_ru": "Гражданская авиация, суда, дороги и перевозки; суда, рассматриваемые в военной роли, относятся к военному делу и безопасности, а космические полёты — к астрономии и космосу.",
+          "include_examples": [
+            "The passenger ferry connects two coastal towns.",
+            "The road network carries freight between the port and inland warehouses.",
+            "The airliner carries passengers between inland airports."
+          ],
+          "exclude_examples": [
+            "The warship deploys its weapons to defend a naval formation: the military role concerns Military affairs and security.",
+            "The spacecraft enters a transfer orbit: the spaceflight concerns Astronomy and space.",
+            "The bridge transfers its load through an arch to its foundations: the structural design concerns Architecture and structures."
+          ]
+        },
+        {
+          "label_id": "ruwiki-good-thematized-2026.social-sciences-education",
+          "name": "Общество и образование",
+          "name_en": "Society and education",
+          "name_ru": "Общество и образование",
+          "definition_en": "Psychology, ethnography, Oriental studies and education as substantive subjects; a general reference to culture or society does not establish this class, and a studied object or a research method retains its own locally expressed subject.",
+          "explanation_ru": "Психология, этнография, востоковедение и образование как содержательные предметы; общее упоминание культуры или общества не устанавливает эту тему, а изучаемый объект или исследовательский метод сохраняет собственный локально выраженный предмет.",
+          "include_examples": [
+            "The psychologist examines how working memory changes during a demanding attention task.",
+            "The ethnographic account compares household customs and patterns of kinship.",
+            "The course teaches pupils to revise an argument after receiving feedback.",
+            "The discussion examines the scope and research traditions of Oriental studies."
+          ],
+          "exclude_examples": [
+            "The comparison studies the bias of a statistical estimator: the method concerns Mathematics and statistics.",
+            "The lesson’s example explains a chemical reaction: the reaction itself concerns Chemistry.",
+            "The account describes an ancient dynasty’s succession: the historical development concerns History and archaeology.",
+            "The sentence merely calls an event important for society, without a substantive social-science or educational subject."
+          ]
+        }
+      ]
+    }
+  }
+}

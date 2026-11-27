@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="367" viewBox="0 0 780 367" role="img" aria-labelledby="title description" xml:lang="ru">
+  <title id="title">Две цепочки в статье «Планеризм». Разметка LLM</title>
+  <desc id="description">Синяя заливка со сплошным подчёркиванием обозначает транспорт. Оранжевая с пунктирным подчёркиванием обозначает науки о Земле. Абзац оригинала: Поскольку для полётов в термальных потоках необходимо, чтобы нагревался воздух, такие полёты эффективны только в средних широтах с весны до конца лета. Зимой солнечные лучи могут создать только слабые термики, поэтому планеристы в это время года используют потоки обтекания и волновые потоки.</desc>
+  <metadata data-corpus="ruwiki-good-thematized-2026" data-document="ruwiki/1026527" data-revision="152916092" data-release="D266" data-input-package="D267" data-annotator="gpt-6.1-sol" data-source-sha256="0f5dfe7ff0a95f83a597b5523889d1ba20978acc8da8101c52d4b75851ace14a" data-index-base="0">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/terms/">
+      <rdf:Description rdf:about="">
+        <dc:creator>Текст участников Русской Википедии. Визуализация выделяет сохранённые решения LLM.</dc:creator>
+        <dc:source rdf:resource="https://ru.wikipedia.org/w/index.php?oldid=152916092"/>
+        <dc:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <style>
+    .sans {font-family: "DejaVu Sans", sans-serif; fill: #1a2934}
+    .passage {font-family: "Noto Serif", "DejaVu Serif", serif; font-size: 23px; fill: #17242d}
+    .bg-transport {fill: #d9edf9} .bg-earth-science {fill: #ffead3}
+    .mark-transport {stroke: #175882; stroke-width: 1.9}
+    .mark-earth-science {stroke: #894715; stroke-width: 1.9; stroke-dasharray: 3.4 2.4}
+  </style>
+  <rect width="780" height="367" fill="#fff"/>
+  <g class="sans">
+    <text x="26" y="34" font-size="24" font-weight="bold">Фрагмент статьи «Планеризм»</text>
+    <text x="754" y="33" text-anchor="end" font-size="17">Разметка LLM</text>
+    <rect class="bg-transport" x="26" y="53" width="24" height="15" rx="2"/>
+    <line class="mark-transport" x1="26" y1="69" x2="50" y2="69"/>
+    <text x="58" y="68" font-size="17">Транспорт</text>
+    <rect class="bg-earth-science" x="175" y="53" width="24" height="15" rx="2"/>
+    <line class="mark-earth-science" x1="175" y1="69" x2="199" y2="69"/>
+    <text x="207" y="68" font-size="17">Науки о Земле</text>
+  </g>
+  <path d="M26 84H754" fill="none" stroke="#d5dce0"/>
+  <g id="passage" class="passage">
+      <g>
+        <text x="26.0" y="118.0" textLength="124.0" lengthAdjust="spacingAndGlyphs">Поскольку</text>
+      </g>
+      <g>
+        <text x="156.0" y="118.0" textLength="41.0" lengthAdjust="spacingAndGlyphs">для</text>
+      </g>
+      <g data-index="1115" data-label="transport">
+        <rect class="bg-transport" x="202.0" y="98.0" width="94.0" height="24" rx="2"/>
+        <line class="mark-transport" x1="203.0" x2="295.0" y1="122.0" y2="122.0"/>
+        <text x="203.0" y="118.0" textLength="92.0" lengthAdjust="spacingAndGlyphs">полётов</text>
+      </g>
+      <g>
+        <text x="301.0" y="118.0" textLength="13.0" lengthAdjust="spacingAndGlyphs">в</text>
+      </g>
+      <g data-index="1116" data-label="earth-science">
+        <rect class="bg-earth-science" x="319.0" y="98.0" width="148.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="320.0" x2="466.0" y1="122.0" y2="122.0"/>
+        <text x="320.0" y="118.0" textLength="146.0" lengthAdjust="spacingAndGlyphs">термальных</text>
+      </g>
+      <g data-index="1117" data-label="earth-science">
+        <rect class="bg-earth-science" x="471.0" y="98.0" width="96.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="472.0" x2="566.0" y1="122.0" y2="122.0"/>
+        <text x="472.0" y="118.0" textLength="94.0" lengthAdjust="spacingAndGlyphs">потоках</text>
+      </g>
+      <g>
+        <text x="572.0" y="118.0" textLength="149.0" lengthAdjust="spacingAndGlyphs">необходимо,</text>
+      </g>
+      <g>
+        <text x="26.0" y="155.0" textLength="73.0" lengthAdjust="spacingAndGlyphs">чтобы</text>
+      </g>
+      <g data-index="1118" data-label="earth-science">
+        <rect class="bg-earth-science" x="104.0" y="135.0" width="133.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="105.0" x2="236.0" y1="159.0" y2="159.0"/>
+        <text x="105.0" y="155.0" textLength="131.0" lengthAdjust="spacingAndGlyphs">нагревался</text>
+      </g>
+      <g data-index="1119" data-label="earth-science">
+        <rect class="bg-earth-science" x="241.0" y="135.0" width="80.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="242.0" x2="320.0" y1="159.0" y2="159.0"/>
+        <text x="242.0" y="155.0" textLength="84.0" lengthAdjust="spacingAndGlyphs">воздух,</text>
+      </g>
+      <g>
+        <text x="332.0" y="155.0" textLength="67.0" lengthAdjust="spacingAndGlyphs">такие</text>
+      </g>
+      <g data-index="1120" data-label="transport">
+        <rect class="bg-transport" x="404.0" y="135.0" width="87.0" height="24" rx="2"/>
+        <line class="mark-transport" x1="405.0" x2="490.0" y1="159.0" y2="159.0"/>
+        <text x="405.0" y="155.0" textLength="85.0" lengthAdjust="spacingAndGlyphs">полёты</text>
+      </g>
+      <g data-index="1121" data-label="transport">
+        <rect class="bg-transport" x="495.0" y="135.0" width="149.0" height="24" rx="2"/>
+        <line class="mark-transport" x1="496.0" x2="643.0" y1="159.0" y2="159.0"/>
+        <text x="496.0" y="155.0" textLength="147.0" lengthAdjust="spacingAndGlyphs">эффективны</text>
+      </g>
+      <g>
+        <text x="26.0" y="192.0" textLength="79.0" lengthAdjust="spacingAndGlyphs">только</text>
+      </g>
+      <g>
+        <text x="111.0" y="192.0" textLength="13.0" lengthAdjust="spacingAndGlyphs">в</text>
+      </g>
+      <g data-index="1122" data-label="earth-science">
+        <rect class="bg-earth-science" x="129.0" y="172.0" width="100.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="130.0" x2="228.0" y1="196.0" y2="196.0"/>
+        <text x="130.0" y="192.0" textLength="98.0" lengthAdjust="spacingAndGlyphs">средних</text>
+      </g>
+      <g data-index="1123" data-label="earth-science">
+        <rect class="bg-earth-science" x="233.0" y="172.0" width="107.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="234.0" x2="339.0" y1="196.0" y2="196.0"/>
+        <text x="234.0" y="192.0" textLength="105.0" lengthAdjust="spacingAndGlyphs">широтах</text>
+      </g>
+      <g>
+        <text x="345.0" y="192.0" textLength="12.0" lengthAdjust="spacingAndGlyphs">с</text>
+      </g>
+      <g data-index="1124">
+        <text x="363.0" y="192.0" textLength="71.0" lengthAdjust="spacingAndGlyphs">весны</text>
+      </g>
+      <g>
+        <text x="440.0" y="192.0" textLength="27.0" lengthAdjust="spacingAndGlyphs">до</text>
+      </g>
+      <g data-index="1125">
+        <text x="473.0" y="192.0" textLength="70.0" lengthAdjust="spacingAndGlyphs">конца</text>
+      </g>
+      <g data-index="1126">
+        <text x="549.0" y="192.0" textLength="57.0" lengthAdjust="spacingAndGlyphs">лета.</text>
+      </g>
+      <g data-index="1127">
+        <text x="26.0" y="229.0" textLength="78.0" lengthAdjust="spacingAndGlyphs">Зимой</text>
+      </g>
+      <g data-index="1128" data-label="earth-science">
+        <rect class="bg-earth-science" x="108.0" y="209.0" width="129.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="109.0" x2="236.0" y1="233.0" y2="233.0"/>
+        <text x="109.0" y="229.0" textLength="127.0" lengthAdjust="spacingAndGlyphs">солнечные</text>
+      </g>
+      <g data-index="1129" data-label="earth-science">
+        <rect class="bg-earth-science" x="240.0" y="209.0" width="60.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="241.0" x2="299.0" y1="233.0" y2="233.0"/>
+        <text x="241.0" y="229.0" textLength="58.0" lengthAdjust="spacingAndGlyphs">лучи</text>
+      </g>
+      <g>
+        <text x="304.0" y="229.0" textLength="68.0" lengthAdjust="spacingAndGlyphs">могут</text>
+      </g>
+      <g data-index="1130" data-label="earth-science">
+        <rect class="bg-earth-science" x="376.0" y="209.0" width="90.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="377.0" x2="465.0" y1="233.0" y2="233.0"/>
+        <text x="377.0" y="229.0" textLength="88.0" lengthAdjust="spacingAndGlyphs">создать</text>
+      </g>
+      <g>
+        <text x="470.0" y="229.0" textLength="79.0" lengthAdjust="spacingAndGlyphs">только</text>
+      </g>
+      <g data-index="1131" data-label="earth-science">
+        <rect class="bg-earth-science" x="553.0" y="209.0" width="86.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="554.0" x2="638.0" y1="233.0" y2="233.0"/>
+        <text x="554.0" y="229.0" textLength="84.0" lengthAdjust="spacingAndGlyphs">слабые</text>
+      </g>
+      <g data-index="1132" data-label="earth-science">
+        <rect class="bg-earth-science" x="642.0" y="209.0" width="106.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="643.0" x2="747.0" y1="233.0" y2="233.0"/>
+        <text x="643.0" y="229.0" textLength="110.0" lengthAdjust="spacingAndGlyphs">термики,</text>
+      </g>
+      <g>
+        <text x="26.0" y="266.0" textLength="97.0" lengthAdjust="spacingAndGlyphs">поэтому</text>
+      </g>
+      <g data-index="1133" data-label="transport">
+        <rect class="bg-transport" x="128.0" y="246.0" width="145.0" height="24" rx="2"/>
+        <line class="mark-transport" x1="129.0" x2="272.0" y1="270.0" y2="270.0"/>
+        <text x="129.0" y="266.0" textLength="143.0" lengthAdjust="spacingAndGlyphs">планеристы</text>
+      </g>
+      <g>
+        <text x="278.0" y="266.0" textLength="13.0" lengthAdjust="spacingAndGlyphs">в</text>
+      </g>
+      <g>
+        <text x="297.0" y="266.0" textLength="37.0" lengthAdjust="spacingAndGlyphs">это</text>
+      </g>
+      <g data-index="1134">
+        <text x="340.0" y="266.0" textLength="72.0" lengthAdjust="spacingAndGlyphs">время</text>
+      </g>
+      <g data-index="1135">
+        <text x="418.0" y="266.0" textLength="51.0" lengthAdjust="spacingAndGlyphs">года</text>
+      </g>
+      <g data-index="1136">
+        <text x="475.0" y="266.0" textLength="138.0" lengthAdjust="spacingAndGlyphs">используют</text>
+      </g>
+      <g data-index="1137" data-label="earth-science">
+        <rect class="bg-earth-science" x="25.0" y="283.0" width="85.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="26.0" x2="109.0" y1="307.0" y2="307.0"/>
+        <text x="26.0" y="303.0" textLength="83.0" lengthAdjust="spacingAndGlyphs">потоки</text>
+      </g>
+      <g data-index="1138" data-label="earth-science">
+        <rect class="bg-earth-science" x="114.0" y="283.0" width="124.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="115.0" x2="237.0" y1="307.0" y2="307.0"/>
+        <text x="115.0" y="303.0" textLength="122.0" lengthAdjust="spacingAndGlyphs">обтекания</text>
+      </g>
+      <g>
+        <text x="243.0" y="303.0" textLength="16.0" lengthAdjust="spacingAndGlyphs">и</text>
+      </g>
+      <g data-index="1139" data-label="earth-science">
+        <rect class="bg-earth-science" x="264.0" y="283.0" width="114.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="265.0" x2="377.0" y1="307.0" y2="307.0"/>
+        <text x="265.0" y="303.0" textLength="112.0" lengthAdjust="spacingAndGlyphs">волновые</text>
+      </g>
+      <g data-index="1140" data-label="earth-science">
+        <rect class="bg-earth-science" x="382.0" y="283.0" width="85.0" height="24" rx="2"/>
+        <line class="mark-earth-science" x1="383.0" x2="466.0" y1="307.0" y2="307.0"/>
+        <text x="383.0" y="303.0" textLength="89.0" lengthAdjust="spacingAndGlyphs">потоки.</text>
+      </g>
+  </g>
+  <path d="M26 325H754" fill="none" stroke="#d5dce0"/>
+  <g class="sans" font-size="14" fill="#354955" transform="translate(26,349)">
+    <a xlink:href="https://ru.wikipedia.org/w/index.php?oldid=152916092"><text>Текст участников Русской Википедии · версия 152916092</text></a>
+    <a xlink:href="https://creativecommons.org/licenses/by-sa/4.0/"><text x="728" text-anchor="end">CC BY-SA 4.0</text></a>
+  </g>
+</svg>

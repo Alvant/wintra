@@ -1,0 +1,120 @@
+{
+  "bbc-news": {
+    "repo": "TopicNet/BBC-News",
+    "revision": "fa53b40dff106e16b23ae7f112d2444acd4399ce",
+    "files": {
+      "data/noow.csv": "96051e9d10faf1bebe1a3baeaeef5bc93e806cf0ad0fb9882e9574e5385931e4",
+      "data/splits.json": "e5d4cdaf68abd6d38fb6965da40e1bfd1915ac476209f021a3218e0e8e626d6a"
+    },
+    "modality": "@word",
+    "expected": {
+      "fit.vw": "dea4873044c9f10297d12cd2bd1f84eda9607eb86a39ff7cdfbefd311f0d7f9d",
+      "calibration.vw": "300c4c33978e58e5eecd4aaadde0a213c11d8ae069c6b4d8843d14de0eab851a",
+      "validation.vw": "ee52ed2fe288533dda3e349755fe40942449ca9f239fb33a10d646ee8f42050e",
+      "dictionary-first.json": "1e8d52b92d65b3bb13310f931d345eeed42de9cb375f3e57b29ceefcdee22807"
+    },
+    "dictionary_data_sha256": "5483410ee1b6cf647bce0734a2f5b61c99d573a1efcd2ff27d5a4acf83f65932",
+    "annotation_sha256": "067321f03b9885e90378f494f7c56fb94e2d25e0a46fd3c84faf9b90f7b8c74a"
+  },
+  "postnauka": {
+    "repo": "TopicNet/PostNauka",
+    "revision": "52a666a7c2423595b1b809c45204c4186913f38a",
+    "files": {
+      "data/noow/postnauka.csv.gz": "73a6717fc90034e54628515c15b51f8d48bc04b877cab31789890c9cc3b362fa"
+    },
+    "modality": "@lemmatized",
+    "expected": {
+      "fit.vw": "c701d4515a5de04923cece6662bda8006b71266ad947f5219333b98c4a319743",
+      "calibration.vw": "f8571553586668dd2a907e27f3b8d4e391160d9008d453be10e86051c10f4f76",
+      "validation.vw": "90c9260636a733e2e476a1d2d6203bd9a497b971470660e0b6e92df1db0abad3",
+      "dictionary-first.json": "de1a4f5bf7bf15a8dd579e97c73065be30d18e7e07de31d3a77771c243c42742"
+    },
+    "dictionary_data_sha256": "eff52bd9f251fac9e2372c86b541619048206382dc5ba4b7cac73a1ea489724c",
+    "annotation_sha256": "9f10da9793f06603a69e606ece682fdfc2f086688b4207d1923fe3d3ae5342d9"
+  },
+  "20ng": {
+    "repo": "TopicNet/20-Newsgroups",
+    "revision": "2ee1f249dd59a0c43697a2bda03b5763307aacfb",
+    "files": {
+      "data/20NG.csv.gz": "bca1d2fdb40f23cc02443fcf7e27da55170755fc8820a49b4a21c15ee5ce04bd",
+      "data/20NG_test.csv.gz": "fdb7d1df2bd00614e922d9d66a520fc874c1904cef1dddcac5f2b07854125688"
+    },
+    "modality": "@lemmatized",
+    "expected": {
+      "fit.vw": "02b19c71211475db69c47b53c4b9421f142c3d12515fda3784a63d221f2caa2a",
+      "calibration.vw": "3521d2f6a6436215f060674d2099e97dee9eaadae647417b5eb9cd5e26328a9d",
+      "validation.vw": "686c7b181f4d57c4f65a4b8240f23f696d9c3bc78f7f6efcbdbcf45601efa020",
+      "dictionary-first.json": "1a63e4b909b7e3382a90d9c1df7064a101b30ff11b3f595281186d4e74b83d5f"
+    },
+    "dictionary_data_sha256": "334942fefae9d1921387abbe712b96bd891f01c388a3cf41ecbfa27d66c533ef",
+    "annotation_sha256": "e81319561724b7e2a5df24adb530d38c829f3c3d96f7096060941e68e490629c"
+  },
+  "scinews": {
+    "repo": "TopicNet/SciNews",
+    "revision": "66db2798e3fd61b84acd28997bd2851672559eed",
+    "files": {
+      "data/noow.csv": "1583bd93c7c5ef660fb18b255984d8a0caf721f8ac21026d40536f673a73ecbe",
+      "data/splits.json": "d2e221cca3c7297d5b84f0d18dc2a7ba448e3775e33ff96a5e4bd30b33d13400"
+    },
+    "modality": "@word",
+    "expected": {
+      "fit.vw": "58f39be9f6b8814d768e46f3f98018239b9db21e2b3ca645e8af59b0eb76a156",
+      "calibration.vw": "e8038e497342d9b66a8092c15e44f2f015ddd4fab96b028ae133713112a59ed3",
+      "validation.vw": "4d1e85329b26c8bda964f9e25648f81e1ae0d67e0176e3bf999605faa98e852e",
+      "dictionary-first.json": "3fbe29a291d7e20c6a00c1c38eb00cef43567066d920c822485236fcb1ad4f10"
+    },
+    "dictionary_data_sha256": "30723339d1a4b2b3f45d59bbf9b410188468ea2f368fb897a75770c4e2978db8",
+    "annotation_sha256": "cd15bdd44d88357183f07216e9982b860b4fc94fa886c9809c274b6a75b227cd"
+  },
+  "watan-2004": {
+    "repo": "TopicNet/Watan-2004",
+    "revision": "6e24a308539f7b9aea570f72b402e8ab2008c129",
+    "files": {
+      "data/noow.csv": "28e9aef186079cd8ae3ebcdf84605f1f5c3425283e3b34480d8f977b2e910b98",
+      "data/splits.json": "41460f2c0eaea55ef1192b8cd8e70850307def8fcc1aa8f039e44cb1b7942691"
+    },
+    "modality": "@word",
+    "expected": {
+      "fit.vw": "92148cb76fea739ca47c81b7209bc86da7b054ae09b4ac3c19264087118f67e3",
+      "calibration.vw": "1ad6ceb2ec6485a5ffa165439523ace4ee585b192f744a12b96efbbbbd684cf9",
+      "validation.vw": "035b233077e8ac6483b9a116d0c6330db604397b5a0f39bcd91518f33cd84960",
+      "dictionary-first.json": "3ee2cb51137b67dc1859763332ae6171f8dd11ebdb38cc935b16a562acfadb4a"
+    },
+    "dictionary_data_sha256": "d4146dbcd1662ee7563393e1c14cec98004159071cbd6178927ee4a4a2d0419c",
+    "annotation_sha256": "5a6a00353075d24e4563399462d6df98bc8236b5d35fca634ff11afce258841d"
+  },
+  "wos-11967": {
+    "repo": "TopicNet/WOS-11967",
+    "revision": "af86a886668363cec581f30e7125a4a581f7a7b4",
+    "files": {
+      "data/noow.csv": "101d1c8a690ae0fe1b68491cb144ff42114280e12770f8a332647106bd12580e",
+      "data/splits.json": "608c14b244f02df40b897dfc7de3411352079bed0a507f2fd8ccf70b9c5996d7"
+    },
+    "modality": "@word",
+    "expected": {
+      "fit.vw": "b6f02c100bfcd4b0ee7461ba7c9ee2a179039df6a9afcdf4a79e4f04cb81f39d",
+      "calibration.vw": "20cea91ee34b77c98f088004556645c3cf976c4afcf83b0325177204a53b073a",
+      "validation.vw": "feb87724240bd06dd0c41989c0ed870c1b7272607dac5f540cf944fee6ed9bd4",
+      "dictionary-first.json": "8e9654cc7895691e523df74b1e4ed5c75f5dc5ba5408e4fefcae62126f48b246"
+    },
+    "dictionary_data_sha256": "eae4508e20b91be0b36aa06e3825b126d66f45f37a2b1d5f5f5419da11a6a18b",
+    "annotation_sha256": "b1be4f203e937d408d5ab57f65b218734dd47d05368efa1ed2469432f80bac3e"
+  },
+  "ruwiki-good-thematized-2026": {
+    "repo": "TopicNet/RuWiki-Good-Thematized-2026",
+    "revision": "0550d1f910f9e522616cf125b30b9b4fcf881086",
+    "files": {
+      "data/noow.csv": "2c71aa6b5a327ebe924f5f0160eaf6f923a86da1a3a7fe8c68aa67f8858f8b6b",
+      "data/splits.json": "798a38e397af640901e7f832694d69457d4d6d2982d435fe2d5756e2e5e4aa0b"
+    },
+    "modality": "@word",
+    "expected": {
+      "fit.vw": "79a4666576eadfd33e5ac6e43a99f06257559b7b7b79d100c9c928851bf81024",
+      "calibration.vw": "bfaeb670ef6683a3d17e0466bbe2e2e4b2cde8ec532e1973bb9f3e8d3504ef7d",
+      "validation.vw": "ad10363c1d954ce2569f7b56a628f199fb9b7623a040f7ac9ee7bb64a2f9ed63",
+      "dictionary-first.json": "3a347b4d91f402df9b8e59270d960067b5d168a20f7c0bf51013736ab80eb94a"
+    },
+    "dictionary_data_sha256": "7ac64add3238e3b8cb5153caef2b433a4dd5386d3b565b3e9d1558e7950b120b",
+    "annotation_sha256": "57cfd3ea2c448ff47ad016099f215d86605b99bca39e0e7451fd84c2242d2647"
+  }
+}

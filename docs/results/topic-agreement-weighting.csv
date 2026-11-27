@@ -1,0 +1,17 @@
+dataset,variant,metric,estimate
+postnauka,llm2,legacy_semantic_cos,0.1695652173913043
+postnauka,llm2,weighted_posterior_npmi,0.5278260869565217
+20ng,llm2,legacy_semantic_cos,-0.055652173913043446
+20ng,llm2,weighted_posterior_npmi,0.29043478260869565
+watan-2004,llm2,legacy_semantic_cos,0.043478260869565216
+watan-2004,llm2,weighted_posterior_npmi,0.5008695652173913
+bbc-news,llm2,legacy_semantic_cos,-0.14695652173913049
+bbc-news,llm2,weighted_posterior_npmi,-0.017391304347826153
+scinews,llm2,legacy_semantic_cos,-0.12869565217391304
+scinews,llm2,weighted_posterior_npmi,0.19913043478260867
+wos-11967,llm2,legacy_semantic_cos,0.012173913043478271
+wos-11967,llm2,weighted_posterior_npmi,-0.1678260869565217
+ruwiki-good-thematized-2026,llm2,legacy_semantic_cos,0.022608695652173896
+ruwiki-good-thematized-2026,llm2,weighted_posterior_npmi,0.5278260869565217
+overall,llm2,legacy_semantic_cos,-0.011925465838509326
+overall,llm2,weighted_posterior_npmi,0.26583850931677017

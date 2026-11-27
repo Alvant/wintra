@@ -1,0 +1,135 @@
+dataset,label_id,name,documents
+postnauka,антропология,антропология,116
+postnauka,астрономия,астрономия,202
+postnauka,астрофизика,астрофизика,166
+postnauka,биология,биология,600
+postnauka,вселенная,вселенная,112
+postnauka,ген,ген,111
+postnauka,генетика,генетика,144
+postnauka,геном,геном,105
+postnauka,государство,государство,101
+postnauka,днк,днк,114
+postnauka,история,история,558
+postnauka,история_россии,история_россии,109
+postnauka,клетка,клетка,105
+postnauka,культура,культура,427
+postnauka,лингвистика,лингвистика,211
+postnauka,математика,математика,143
+postnauka,медицина,медицина,240
+postnauka,мозг,мозг,152
+postnauka,образование,образование,139
+postnauka,общество,общество,224
+postnauka,политика,политика,117
+postnauka,психология,психология,157
+postnauka,россия,россия,261
+postnauka,социология,социология,278
+postnauka,технологии,технологии,243
+postnauka,физика,физика,390
+postnauka,филология,филология,158
+postnauka,философия,философия,246
+postnauka,химия,химия,126
+postnauka,эволюция,эволюция,126
+postnauka,экономика,экономика,203
+postnauka,язык,язык,251
+postnauka,,Без метки,190
+20ng,alt.atheism,alt.atheism,778
+20ng,comp.graphics,comp.graphics,950
+20ng,comp.os.ms-windows.misc,comp.os.ms-windows.misc,931
+20ng,comp.sys.ibm.pc.hardware,comp.sys.ibm.pc.hardware,961
+20ng,comp.sys.mac.hardware,comp.sys.mac.hardware,926
+20ng,comp.windows.x,comp.windows.x,979
+20ng,misc.forsale,misc.forsale,951
+20ng,rec.autos,rec.autos,932
+20ng,rec.motorcycles,rec.motorcycles,968
+20ng,rec.sport.baseball,rec.sport.baseball,949
+20ng,rec.sport.hockey,rec.sport.hockey,972
+20ng,sci.crypt,sci.crypt,959
+20ng,sci.electronics,sci.electronics,956
+20ng,sci.med,sci.med,959
+20ng,sci.space,sci.space,950
+20ng,soc.religion.christian,soc.religion.christian,973
+20ng,talk.politics.guns,talk.politics.guns,885
+20ng,talk.politics.mideast,talk.politics.mideast,917
+20ng,talk.politics.misc,talk.politics.misc,754
+20ng,talk.religion.misc,talk.religion.misc,603
+watan-2004,culture,culture,2746
+watan-2004,economy,economy,3437
+watan-2004,international,international,2001
+watan-2004,local,local,3506
+watan-2004,religion,religion,686
+watan-2004,sports,sports,4508
+bbc-news,business,business,500
+bbc-news,entertainment,entertainment,366
+bbc-news,politics,politics,394
+bbc-news,sport,sport,491
+bbc-news,tech,tech,334
+scinews,Biology,Biology,8571
+scinews,Chemistry,Chemistry,3381
+scinews,Computer,Computer,1142
+scinews,Earth,Earth,3856
+scinews,Medicine,Medicine,15098
+scinews,Nano,Nano,2638
+scinews,Other,Other,1164
+scinews,Physics,Physics,4851
+scinews,Space,Space,1153
+wos-11967,0,0,298
+wos-11967,1,1,301
+wos-11967,2,2,300
+wos-11967,3,3,300
+wos-11967,4,4,299
+wos-11967,5,5,300
+wos-11967,6,6,406
+wos-11967,7,7,426
+wos-11967,8,8,389
+wos-11967,9,9,397
+wos-11967,10,10,392
+wos-11967,11,11,393
+wos-11967,12,12,387
+wos-11967,13,13,371
+wos-11967,14,14,402
+wos-11967,15,15,346
+wos-11967,16,16,420
+wos-11967,17,17,386
+wos-11967,18,18,410
+wos-11967,19,19,423
+wos-11967,20,20,384
+wos-11967,21,21,441
+wos-11967,22,22,449
+wos-11967,23,23,309
+wos-11967,24,24,357
+wos-11967,25,25,368
+wos-11967,26,26,321
+wos-11967,27,27,262
+wos-11967,28,28,351
+wos-11967,29,29,340
+wos-11967,30,30,401
+wos-11967,31,31,335
+wos-11967,32,32,301
+ruwiki-good-thematized-2026,architecture,Архитектура и сооружения,428
+ruwiki-good-thematized-2026,astronomy-space,Астрономия и космос,283
+ruwiki-good-thematized-2026,biology,Биология,1370
+ruwiki-good-thematized-2026,military-security,Военное дело и безопасность,2332
+ruwiki-good-thematized-2026,geography,География и места,767
+ruwiki-good-thematized-2026,food,Еда и гастрономия,92
+ruwiki-good-thematized-2026,games,Игры,784
+ruwiki-good-thematized-2026,visual-performing-arts,Изобразительное и сценическое искусство,755
+ruwiki-good-thematized-2026,history-archaeology,История и археология,4177
+ruwiki-good-thematized-2026,film-television-animation,"Кино, телевидение и анимация",850
+ruwiki-good-thematized-2026,literature,Литература,1132
+ruwiki-good-thematized-2026,mathematics,Математика и статистика,158
+ruwiki-good-thematized-2026,media-communication,Медиа и коммуникация,123
+ruwiki-good-thematized-2026,health,Медицина и здоровье,207
+ruwiki-good-thematized-2026,music,Музыка,952
+ruwiki-good-thematized-2026,earth-science,Науки о Земле,63
+ruwiki-good-thematized-2026,social-sciences-education,Общество и образование,254
+ruwiki-good-thematized-2026,politics-law,Политика и право,1140
+ruwiki-good-thematized-2026,religion-mythology,Религия и мифология,814
+ruwiki-good-thematized-2026,sport,Спорт,754
+ruwiki-good-thematized-2026,technology,Техника и промышленность,356
+ruwiki-good-thematized-2026,transport,Транспорт,376
+ruwiki-good-thematized-2026,physics,Физика,220
+ruwiki-good-thematized-2026,philosophy,Философия,108
+ruwiki-good-thematized-2026,chemistry,Химия,132
+ruwiki-good-thematized-2026,environment-agriculture,Экология и сельское хозяйство,87
+ruwiki-good-thematized-2026,economy-business,Экономика и бизнес,254
+ruwiki-good-thematized-2026,language,Язык и лингвистика,264

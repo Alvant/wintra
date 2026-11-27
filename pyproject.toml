@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wintra"
+version = "0.1.0"
+description = "Weighted average intra-text coherence"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+analysis = ["scipy", "pandas", "scikit-learn"]
+training = [
+    "bigartm10==0.10.1",
+    "colorlover==0.3.0",
+    "dask[dataframe]==2023.5.0",
+    "dill==0.3.8",
+    "ipython==8.12.3",
+    "jinja2==3.1.4",
+    "numba==0.58.1",
+    "numexpr==2.8.6",
+    "numpy==1.24.4",
+    "pandas==2.0.3",
+    "plotly==5.20.0",
+    "protobuf==3.20.3",
+    "pytest==8.1.1",
+    "scikit-learn==1.3.2",
+    "scipy==1.10.1",
+    "six==1.16.0",
+    "strictyaml==1.7.3",
+    "toolz==0.12.1",
+    "tqdm==4.66.3",
+]
+
+[tool.setuptools]
+packages = ["wintra", "wintra.lib"]
+py-modules = [
+    "wintra.experiments.probe_topic_model_compatibility",
+    "wintra.experiments.replay_chain_permutations",
+    "wintra.experiments.reproduce_paper",
+]
+package-dir = {wintra = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+wintra = ["THIRD_PARTY.md", "specs/training-corpora.json", "specs/training-*-splits.json.gz", "specs/intracoh-0.5.9-methods.json"]
