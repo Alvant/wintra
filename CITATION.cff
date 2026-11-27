@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use wintra in your research, please cite the accompanying manuscript."
 type: software
-title: "Weighted average intra-text coherence"
+title: "Weighted Intra-Text Coherence"
 authors:
   - family-names: Zhgutov
     given-names: Kirill
@@ -12,7 +12,7 @@ authors:
 license: MIT
 preferred-citation:
   type: unpublished
-  title: "Weighted intra-text coherence as a measure of topic models' interpretability"
+  title: "Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability"
   languages:
     - ru
   notes: "Russian-language manuscript. Original title: Средневзвешенная внутритекстовая когерентность как мера интерпретируемости тематических моделей текстовых коллекций."

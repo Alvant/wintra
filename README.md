@@ -1,6 +1,6 @@
-# Weighted average intra-text coherence
+# Weighted Intra-Text Coherence
 
-Score a topic model on its training documents using weighted average intra-text coherence and the comparison measures from the study. [По-русски](README.ru.md) · [Reproduce the experiment](docs/reproduction.md)
+Score a topic model on its training documents using weighted intra-text coherence and the comparison measures from the study. [По-русски](README.ru.md) · [Reproduce the experiment](docs/reproduction.md)
 
 ## Score your model
 
