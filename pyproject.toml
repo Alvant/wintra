@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "wintra"
 version = "0.1.0"
-description = "Weighted average intra-text coherence"
+description = "Weighted Intra-Text Coherence"
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
