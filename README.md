@@ -1,6 +1,26 @@
 # Weighted Intra-Text Coherence
 
-Score a topic model on its training documents using weighted intra-text coherence and the comparison measures from the study. [По-русски](README.ru.md) · [Reproduce the experiment](docs/reproduction.md)
+Score a topic model on its training documents using weighted intra-text coherence and the comparison measures from the study.
+
+[Score your model](#score-your-model) · [По-русски](README.ru.md) · [Reproduce the experiment](docs/reproduction.md)
+
+In each excerpt, matching colors and underlines show which words a large language model grouped into a thematic chain, and we used these chains to evaluate topic models on held-out documents.
+
+![PostNauka. Three thematic chains run through a Russian passage about Hamlet in Klingon and machine translation.](docs/chains-postnauka-en.svg)
+
+*English translation.* Several books have been translated into Klingon, including *Hamlet*. Klingon also became the only language invented for artistic purposes to earn a place in a working machine translation system.
+
+The LLM assigned *переведено* (“translated”) to Language and philology, *Гамлет* (*Hamlet*) to Culture, and *систему машинного перевода* (“machine translation system”) to Technology.
+
+[Alexander Piperski, PostNauka](https://postnauka.org/longreads/51238) · `51238.txt`
+
+![20 Newsgroups. In a post about Finnish car tax, “cars” belongs to Automobiles, “sold” and “cheap” to Sale and trade, and “car tax” to General politics.](docs/chains-20ng-en.svg)
+
+[20 Newsgroups collection](https://huggingface.co/datasets/TopicNet/20-Newsgroups) · `rec.autos.103438`
+
+![BBC News. In a story about an interactive Christmas tree, “Christmas tree” and “Tate Britain” belong to Entertainment, while “text messages” and “Bluetooth” belong to Technology.](docs/chains-bbc-en.svg)
+
+[BBC News collection](https://github.com/derekgreene/bbc-datasets) · `bbc_entertainment_001`
 
 ## Score your model
 

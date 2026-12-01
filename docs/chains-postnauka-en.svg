@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="437" viewBox="0 0 510 437" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">PostNauka. Hamlet in Klingon and machine translation</title>
+  <desc id="desc">Classes: Language and philology, Culture, Technology. На клингонский язык переведено несколько книг, в частности «Гамлет». Кроме того, клингонский стал единственным артлангом, удостоившимся чести попасть в настоящую систему машинного перевода.</desc>
+  <style>
+    .body { font: 24px "Liberation Serif", "Times New Roman", serif; fill: #202c33 }
+    .heading { font: bold 28px "Liberation Sans", Arial, sans-serif; fill: #192e39 }
+    .legend { font: 18px "Liberation Sans", Arial, sans-serif; fill: #243941 }
+    .corpus { font: bold 20px "Liberation Sans", Arial, sans-serif; fill: #254754 }
+    .solid .shade { fill: #d9edfa } .solid .rule { stroke: #175982 }
+    .dashed .shade { fill: #ffebd4 } .dashed .rule { stroke: #8a4714; stroke-dasharray: 4 2 }
+    .double .shade { fill: #e8e3f5 } .double .rule { stroke: #664f87 }
+    .rule { fill: none; stroke-width: 1.8 } .double .rule { stroke-width: 1.3 }
+  </style>
+  <rect x=".75" y=".75" width="508.5" height="435.5" rx="13" fill="#fffcf6" stroke="#98aaa9" stroke-width="1.5"/>
+  <g aria-hidden="true" fill="none" stroke="#526f78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(446 15)"><path d="M1 6q7-3 15 1 8-4 15-1v17q-7-3-15 1-8-4-15-1zM16 7v17"/></g>
+  <g class="corpus"><text x="24.00" y="37" textLength="103.38" lengthAdjust="spacingAndGlyphs">PostNauka</text></g>
+  <g class="heading"><text x="24.00" y="81" textLength="237.94" lengthAdjust="spacingAndGlyphs">Hamlet in Klingon</text></g>
+  <g class="heading"><text x="24.00" y="113" textLength="321.94" lengthAdjust="spacingAndGlyphs">and machine translation</text></g>
+  <g id="legend" class="legend">
+    <g class="dashed"><rect class="shade" x="25.00" y="129.00" width="20.00" height="15" rx="2"/><path class="rule" d="M25.00 143.00h20.00"/><text x="53.00" y="142" textLength="191.00" lengthAdjust="spacingAndGlyphs">Language and philology</text></g>
+    <g class="solid"><rect class="shade" x="263.00" y="129.00" width="20.00" height="15" rx="2"/><path class="rule" d="M263.00 143.00h20.00"/><text x="291.00" y="142" textLength="58.00" lengthAdjust="spacingAndGlyphs">Culture</text></g>
+    <g class="double"><rect class="shade" x="25.00" y="156.00" width="20.00" height="15" rx="2"/><path class="rule" d="M25.00 170.00h20.00 M25.00 167.00h20.00"/><text x="53.00" y="169" textLength="93.00" lengthAdjust="spacingAndGlyphs">Technology</text></g>
+  </g>
+  <path d="M24 190h462" stroke="#c7d0cf"/>
+  <g id="excerpt" class="body" xml:lang="ru">
+    <g class="token"><text x="24.00" y="228" textLength="28.00" lengthAdjust="spacingAndGlyphs">На</text></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="59.00" y="207.00" width="134.00" height="28" rx="2"/><path class="rule" d="M59.00 234.00h134.00"/><text x="60.00" y="228" textLength="132.00" lengthAdjust="spacingAndGlyphs">клингонский</text></g></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="200.00" y="207.00" width="50.28" height="28" rx="2"/><path class="rule" d="M200.00 234.00h50.28"/><text x="201.00" y="228" textLength="48.28" lengthAdjust="spacingAndGlyphs">язык</text></g></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="257.28" y="207.00" width="117.88" height="28" rx="2"/><path class="rule" d="M257.28 234.00h117.88"/><text x="258.28" y="228" textLength="115.88" lengthAdjust="spacingAndGlyphs">переведено</text></g></g>
+    <g class="token"><text x="24.00" y="264" textLength="104.38" lengthAdjust="spacingAndGlyphs">несколько</text></g>
+    <g class="token"><g class="solid"><rect class="shade" x="135.38" y="243.00" width="49.19" height="28" rx="2"/><path class="rule" d="M135.38 270.00h49.19"/><text x="136.38" y="264" textLength="47.19" lengthAdjust="spacingAndGlyphs">книг</text></g><text x="184.56" y="264" textLength="6.00" lengthAdjust="spacingAndGlyphs">,</text></g>
+    <g class="token"><text x="197.56" y="264" textLength="11.34" lengthAdjust="spacingAndGlyphs">в</text></g>
+    <g class="token"><text x="215.91" y="264" textLength="102.72" lengthAdjust="spacingAndGlyphs">частности</text></g>
+    <g class="token"><text x="325.62" y="264" textLength="12.00" lengthAdjust="spacingAndGlyphs">«</text><g class="solid"><rect class="shade" x="337.62" y="243.00" width="74.84" height="28" rx="2"/><path class="rule" d="M337.62 270.00h74.84"/><text x="338.62" y="264" textLength="72.84" lengthAdjust="spacingAndGlyphs">Гамлет</text></g><text x="412.47" y="264" textLength="18.00" lengthAdjust="spacingAndGlyphs">».</text></g>
+    <g class="token"><text x="24.00" y="300" textLength="65.84" lengthAdjust="spacingAndGlyphs">Кроме</text></g>
+    <g class="token"><text x="96.84" y="300" textLength="50.34" lengthAdjust="spacingAndGlyphs">того,</text></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="154.19" y="279.00" width="134.00" height="28" rx="2"/><path class="rule" d="M154.19 306.00h134.00"/><text x="155.19" y="300" textLength="132.00" lengthAdjust="spacingAndGlyphs">клингонский</text></g></g>
+    <g class="token"><text x="295.19" y="300" textLength="43.78" lengthAdjust="spacingAndGlyphs">стал</text></g>
+    <g class="token"><text x="24.00" y="336" textLength="148.72" lengthAdjust="spacingAndGlyphs">единственным</text></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="179.72" y="315.00" width="107.66" height="28" rx="2"/><path class="rule" d="M179.72 342.00h107.66"/><text x="180.72" y="336" textLength="105.66" lengthAdjust="spacingAndGlyphs">артлангом</text></g><text x="287.38" y="336" textLength="6.00" lengthAdjust="spacingAndGlyphs">,</text></g>
+    <g class="token"><text x="300.38" y="336" textLength="161.75" lengthAdjust="spacingAndGlyphs">удостоившимся</text></g>
+    <g class="token"><text x="24.00" y="372" textLength="56.72" lengthAdjust="spacingAndGlyphs">чести</text></g>
+    <g class="token"><text x="87.72" y="372" textLength="80.44" lengthAdjust="spacingAndGlyphs">попасть</text></g>
+    <g class="token"><text x="175.16" y="372" textLength="11.34" lengthAdjust="spacingAndGlyphs">в</text></g>
+    <g class="token"><text x="193.50" y="372" textLength="116.09" lengthAdjust="spacingAndGlyphs">настоящую</text></g>
+    <g class="token"><g class="double"><rect class="shade" x="316.59" y="351.00" width="84.50" height="28" rx="2"/><path class="rule" d="M316.59 378.00h84.50 M316.59 375.00h84.50"/><text x="317.59" y="372" textLength="82.50" lengthAdjust="spacingAndGlyphs">систему</text></g></g>
+    <g class="token"><g class="double"><rect class="shade" x="24.00" y="387.00" width="118.69" height="28" rx="2"/><path class="rule" d="M24.00 414.00h118.69 M24.00 411.00h118.69"/><text x="25.00" y="408" textLength="116.69" lengthAdjust="spacingAndGlyphs">машинного</text></g></g>
+    <g class="token"><g class="double"><rect class="shade" x="149.69" y="387.00" width="94.38" height="28" rx="2"/><path class="rule" d="M149.69 414.00h94.38 M149.69 411.00h94.38"/><text x="150.69" y="408" textLength="92.38" lengthAdjust="spacingAndGlyphs">перевода</text></g><text x="244.06" y="408" textLength="6.00" lengthAdjust="spacingAndGlyphs">.</text></g>
+  </g>
+</svg>

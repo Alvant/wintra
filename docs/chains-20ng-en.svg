@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="333" viewBox="0 0 510 333" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">20 Newsgroups. Car tax in Finland</title>
+  <desc id="desc">Classes: Automobiles, Sale and trade, General politics. Many cars sold here in Finland are *small* and *cheap* cars (at least when compared to other cars --- note that we have over 120 % car tax).</desc>
+  <style>
+    .body { font: 24px "Liberation Serif", "Times New Roman", serif; fill: #202c33 }
+    .heading { font: bold 28px "Liberation Sans", Arial, sans-serif; fill: #192e39 }
+    .legend { font: 18px "Liberation Sans", Arial, sans-serif; fill: #243941 }
+    .corpus { font: bold 20px "Liberation Sans", Arial, sans-serif; fill: #254754 }
+    .solid .shade { fill: #d9edfa } .solid .rule { stroke: #175982 }
+    .dashed .shade { fill: #ffebd4 } .dashed .rule { stroke: #8a4714; stroke-dasharray: 4 2 }
+    .double .shade { fill: #e8e3f5 } .double .rule { stroke: #664f87 }
+    .rule { fill: none; stroke-width: 1.8 } .double .rule { stroke-width: 1.3 }
+  </style>
+  <rect x=".75" y=".75" width="508.5" height="331.5" rx="13" fill="#fffcf6" stroke="#98aaa9" stroke-width="1.5"/>
+  <g aria-hidden="true" fill="none" stroke="#526f78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(446 15)"><path d="M2 19v-6l5-1 5-7h10l5 7 4 2v5h-3m-7 0H11m-7 0H2m8-7h14"/><circle cx="7.5" cy="19" r="3.3"/><circle cx="24.5" cy="19" r="3.3"/></g>
+  <g class="corpus"><text x="24.00" y="37" textLength="147.84" lengthAdjust="spacingAndGlyphs">20 Newsgroups</text></g>
+  <g class="heading"><text x="24.00" y="81" textLength="234.84" lengthAdjust="spacingAndGlyphs">Car tax in Finland</text></g>
+  <g id="legend" class="legend">
+    <g class="double"><rect class="shade" x="25.00" y="97.00" width="20.00" height="15" rx="2"/><path class="rule" d="M25.00 111.00h20.00 M25.00 108.00h20.00"/><text x="53.00" y="110" textLength="99.00" lengthAdjust="spacingAndGlyphs">Automobiles</text></g>
+    <g class="dashed"><rect class="shade" x="171.00" y="97.00" width="20.00" height="15" rx="2"/><path class="rule" d="M171.00 111.00h20.00"/><text x="199.00" y="110" textLength="117.00" lengthAdjust="spacingAndGlyphs">Sale and trade</text></g>
+    <g class="solid"><rect class="shade" x="25.00" y="124.00" width="20.00" height="15" rx="2"/><path class="rule" d="M25.00 138.00h20.00"/><text x="53.00" y="137" textLength="124.00" lengthAdjust="spacingAndGlyphs">General politics</text></g>
+  </g>
+  <path d="M24 158h462" stroke="#c7d0cf"/>
+  <g id="excerpt" class="body" xml:lang="en">
+    <g class="token"><text x="24.00" y="196" textLength="56.00" lengthAdjust="spacingAndGlyphs">Many</text></g>
+    <g class="token"><g class="double"><rect class="shade" x="87.00" y="175.00" width="40.66" height="28" rx="2"/><path class="rule" d="M87.00 202.00h40.66 M87.00 199.00h40.66"/><text x="88.00" y="196" textLength="38.66" lengthAdjust="spacingAndGlyphs">cars</text></g></g>
+    <g class="token"><g class="dashed"><rect class="shade" x="134.66" y="175.00" width="42.00" height="28" rx="2"/><path class="rule" d="M134.66 202.00h42.00"/><text x="135.66" y="196" textLength="40.00" lengthAdjust="spacingAndGlyphs">sold</text></g></g>
+    <g class="token"><text x="183.66" y="196" textLength="41.31" lengthAdjust="spacingAndGlyphs">here</text></g>
+    <g class="token"><text x="231.97" y="196" textLength="18.66" lengthAdjust="spacingAndGlyphs">in</text></g>
+    <g class="token"><text x="257.62" y="196" textLength="73.31" lengthAdjust="spacingAndGlyphs">Finland</text></g>
+    <g class="token"><text x="337.94" y="196" textLength="29.31" lengthAdjust="spacingAndGlyphs">are</text></g>
+    <g class="token"><text x="374.25" y="196" textLength="12.00" lengthAdjust="spacingAndGlyphs">*</text><g class="double"><rect class="shade" x="386.25" y="175.00" width="53.97" height="28" rx="2"/><path class="rule" d="M386.25 202.00h53.97 M386.25 199.00h53.97"/><text x="387.25" y="196" textLength="51.97" lengthAdjust="spacingAndGlyphs">small</text></g><text x="440.22" y="196" textLength="12.00" lengthAdjust="spacingAndGlyphs">*</text></g>
+    <g class="token"><text x="24.00" y="232" textLength="34.66" lengthAdjust="spacingAndGlyphs">and</text></g>
+    <g class="token"><text x="65.66" y="232" textLength="12.00" lengthAdjust="spacingAndGlyphs">*</text><g class="dashed"><rect class="shade" x="77.66" y="211.00" width="57.97" height="28" rx="2"/><path class="rule" d="M77.66 238.00h57.97"/><text x="78.66" y="232" textLength="55.97" lengthAdjust="spacingAndGlyphs">cheap</text></g><text x="135.62" y="232" textLength="12.00" lengthAdjust="spacingAndGlyphs">*</text></g>
+    <g class="token"><g class="double"><rect class="shade" x="154.62" y="211.00" width="40.66" height="28" rx="2"/><path class="rule" d="M154.62 238.00h40.66 M154.62 235.00h40.66"/><text x="155.62" y="232" textLength="38.66" lengthAdjust="spacingAndGlyphs">cars</text></g></g>
+    <g class="token"><text x="202.28" y="232" textLength="25.31" lengthAdjust="spacingAndGlyphs">(at</text></g>
+    <g class="token"><text x="234.59" y="232" textLength="43.97" lengthAdjust="spacingAndGlyphs">least</text></g>
+    <g class="token"><text x="285.56" y="232" textLength="52.00" lengthAdjust="spacingAndGlyphs">when</text></g>
+    <g class="token"><text x="344.56" y="232" textLength="94.62" lengthAdjust="spacingAndGlyphs">compared</text></g>
+    <g class="token"><text x="446.19" y="232" textLength="18.66" lengthAdjust="spacingAndGlyphs">to</text></g>
+    <g class="token"><text x="24.00" y="268" textLength="49.31" lengthAdjust="spacingAndGlyphs">other</text></g>
+    <g class="token"><g class="double"><rect class="shade" x="80.31" y="247.00" width="40.66" height="28" rx="2"/><path class="rule" d="M80.31 274.00h40.66 M80.31 271.00h40.66"/><text x="81.31" y="268" textLength="38.66" lengthAdjust="spacingAndGlyphs">cars</text></g></g>
+    <g class="token"><text x="127.97" y="268" textLength="24.00" lengthAdjust="spacingAndGlyphs">---</text></g>
+    <g class="token"><text x="158.97" y="268" textLength="41.31" lengthAdjust="spacingAndGlyphs">note</text></g>
+    <g class="token"><text x="207.28" y="268" textLength="35.97" lengthAdjust="spacingAndGlyphs">that</text></g>
+    <g class="token"><text x="250.25" y="268" textLength="28.00" lengthAdjust="spacingAndGlyphs">we</text></g>
+    <g class="token"><text x="285.25" y="268" textLength="45.31" lengthAdjust="spacingAndGlyphs">have</text></g>
+    <g class="token"><text x="337.56" y="268" textLength="42.66" lengthAdjust="spacingAndGlyphs">over</text></g>
+    <g class="token"><text x="387.22" y="268" textLength="36.00" lengthAdjust="spacingAndGlyphs">120</text></g>
+    <g class="token"><text x="430.22" y="268" textLength="20.00" lengthAdjust="spacingAndGlyphs">%</text></g>
+    <g class="token"><g class="solid"><rect class="shade" x="24.00" y="283.00" width="31.31" height="28" rx="2"/><path class="rule" d="M24.00 310.00h31.31"/><text x="25.00" y="304" textLength="29.31" lengthAdjust="spacingAndGlyphs">car</text></g></g>
+    <g class="token"><g class="solid"><rect class="shade" x="62.31" y="283.00" width="31.31" height="28" rx="2"/><path class="rule" d="M62.31 310.00h31.31"/><text x="63.31" y="304" textLength="29.31" lengthAdjust="spacingAndGlyphs">tax</text></g><text x="93.62" y="304" textLength="14.00" lengthAdjust="spacingAndGlyphs">).</text></g>
+  </g>
+</svg>
