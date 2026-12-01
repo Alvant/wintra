@@ -6,15 +6,15 @@
 
 В каждом отрывке цвет и вид подчёркивания показывают, какие слова языковая модель объединила в одну тематическую цепочку, и по этим цепочкам мы оценивали тематические модели на отложенных документах.
 
-![PostNauka. В отрывке о клингонском слово «переведено» относится к языку, «Гамлет» — к культуре, а «систему машинного перевода» — к технологиям.](docs/chains-postnauka-ru.svg)
+![PostNauka. В отрывке о клингонском слово «переведено» относится к языку, «Гамлет» — к культуре, а «систему машинного перевода» — к технологиям.](docs/images/chains-postnauka-ru.svg)
 
 [Александр Пиперски, «ПостНаука»](https://postnauka.org/longreads/51238) · `51238.txt`
 
-![20 Newsgroups. В сообщении о налоге в Финляндии слово «cars» относится к автомобилям, «sold» и «cheap» — к купле-продаже, а «car tax» — к политике.](docs/chains-20ng-ru.svg)
+![20 Newsgroups. В сообщении о налоге в Финляндии слово «cars» относится к автомобилям, «sold» и «cheap» — к купле-продаже, а «car tax» — к политике.](docs/images/chains-20ng-ru.svg)
 
 [Коллекция 20 Newsgroups](https://huggingface.co/datasets/TopicNet/20-Newsgroups) · `rec.autos.103438`
 
-![BBC News. В новости об интерактивной ёлке «Christmas tree» и «Tate Britain» относятся к культуре, а «text messages» и «Bluetooth» — к технологиям.](docs/chains-bbc-ru.svg)
+![BBC News. В новости об интерактивной ёлке «Christmas tree» и «Tate Britain» относятся к культуре, а «text messages» и «Bluetooth» — к технологиям.](docs/images/chains-bbc-ru.svg)
 
 [Коллекция BBC News](https://github.com/derekgreene/bbc-datasets) · `bbc_entertainment_001`
 
