@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use wintra in your research, please cite the accompanying manuscript."
+message: "If you use wintra in your research, please cite the accompanying preprint."
 type: software
 title: "Weighted Intra-Text Coherence"
 authors:
@@ -11,11 +11,12 @@ authors:
     given-names: Konstantin
 license: MIT
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability"
+  journal: "arXiv preprint arXiv:2612.01863"
+  url: "https://arxiv.org/abs/2612.01863"
   languages:
-    - ru
-  notes: "Russian-language manuscript. Original title: Средневзвешенная внутритекстовая когерентность как мера интерпретируемости тематических моделей текстовых коллекций."
+    - en
   authors:
     - family-names: Zhgutov
       given-names: Kirill

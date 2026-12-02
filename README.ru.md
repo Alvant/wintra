@@ -78,4 +78,18 @@ for topic in scores.topics:
 
 Для анализа установите `pip install '.[analysis]'`, для нативных библиотек обучения — `pip install '.[training]'`. Для эксперимента создайте окружение Python 3.11.15, установите в него зависимости обучения, затем выполните `pip install --no-deps topicnet==0.9.0`. Так TopicNet использует закреплённую версию bigartm10. Команды и необходимые данные описаны в [инструкции по воспроизведению](docs/reproduction.md).
 
-Библиографические сведения приведены в [записи для цитирования](CITATION.cff), а источники данных и сторонних программ — в [описании компонентов](THIRD_PARTY.md).
+Источники данных и сторонних программ приведены в [описании компонентов](THIRD_PARTY.md).
+
+## Как цитировать
+
+Если вы используете wintra в исследовании, сошлитесь на наш [препринт на arXiv](https://arxiv.org/abs/2612.01863). [Запись для цитирования](CITATION.cff)
+
+```bibtex
+@article{zhgutov2026wintra,
+    title={Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability},
+    author={Zhgutov, Kirill and Alekseev, Vasiliy and Vorontsov, Konstantin},
+    journal={arXiv preprint arXiv:2612.01863},
+    url={https://arxiv.org/abs/2612.01863},
+    year={2026}
+}
+```

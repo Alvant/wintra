@@ -82,4 +82,18 @@ For Watan-2004, sign in to Hugging Face and request access for non-commercial re
 
 Install optional dependencies with `pip install '.[analysis]'` for analysis or `pip install '.[training]'` for the native model bindings. For the experiment use Python 3.11.15, install the training extra and then run `pip install --no-deps topicnet==0.9.0` in that environment. This uses the pinned bigartm10 bindings with TopicNet. See the commands, data requirements and available reproduction paths in the [reproduction guide](docs/reproduction.md).
 
-See the [citation record](CITATION.cff) for the manuscript and [third-party notices](THIRD_PARTY.md) for the software and data sources.
+For software and data sources, see the [third-party notices](THIRD_PARTY.md).
+
+## Citation
+
+If you use wintra in your research, please cite our [preprint on arXiv](https://arxiv.org/abs/2612.01863). [Citation metadata](CITATION.cff)
+
+```bibtex
+@article{zhgutov2026wintra,
+    title={Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability},
+    author={Zhgutov, Kirill and Alekseev, Vasiliy and Vorontsov, Konstantin},
+    journal={arXiv preprint arXiv:2612.01863},
+    url={https://arxiv.org/abs/2612.01863},
+    year={2026}
+}
+```
